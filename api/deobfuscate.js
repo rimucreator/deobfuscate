@@ -3,7 +3,7 @@
 const { deobfuscate } = require('../lib/deobfuscate');
 const { analyze } = require('../lib/analyzer');
 
-const MAX_CODE_CHARS = 500_000;
+const MAX_CODE_CHARS = 200_000;
 
 module.exports = (req, res) => {
   if (req.method !== 'POST') {
