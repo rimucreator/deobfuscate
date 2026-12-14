@@ -77,6 +77,10 @@ async function deobfuscateCode() {
         setStatus("Please enter JavaScript code first.", "error");
         return;
     }
+    if (code.length > 200000) {
+    setStatus("Input terlalu besar (maks 200.000 karakter). Potong kodenya dulu.", "error");
+    return;
+}
 
     runBtn.disabled = true;
     runBtnText.textContent = "Processing...";
