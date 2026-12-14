@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Deobfuscator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">JS</div>
+                <div>
+                    <h2>Deobfuscator</h2>
+                    <span>JavaScript Toolkit</span>
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <p class="section-label">WORKSPACE</p>
+                <a href="/" class="nav-item active">
+                    <span>⌘</span> Deobfuscator
+                </a>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div class="status-indicator">
+                    <span class="dot"></span>
+                    Backend API
+                    <span class="online-label">Ready</span>
+                </div>
+                <p class="version">Version 0.2.0</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <p class="breadcrumb">Workspace / <span>Deobfuscator</span></p>
+                    <h1>JavaScript Deobfuscator</h1>
+                    <p class="subtitle">Analyze, decode, and beautify JavaScript code.</p>
+                </div>
+                <div class="topbar-badge">
+                    <span class="dot"></span>
+                    System Ready
+                </div>
+            </header>
+
+            <section class="workspace">
+                <div class="panel editor-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <span class="file-icon">JS</span>
+                            <div>
+                                <h3>Input Code</h3>
+                                <p>Paste your obfuscated JavaScript here</p>
+                            </div>
+                        </div>
+                        <button class="secondary-btn" id="clearBtn">Clear</button>
+                    </div>
+
+                    <textarea
+                        id="inputCode"
+                        spellcheck="false"
+                        placeholder="// Paste your JavaScript code here...
+
+var _0x1234 = '\x48\x65\x6c\x6c\x6f';
+console.log(_0x1234);"
+                    ></textarea>
+
+                    <div class="editor-footer">
+                        <span id="inputCount">0 characters</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="action-area">
+                    <button class="run-btn" id="runBtn">
+                        <span>✦</span>
+                        <span id="runBtnText">Deobfuscate Code</span>
+                    </button>
+                    <p id="statusText">Ready to process your code</p>
+                </div>
+
+                <div class="panel output-panel">
+                    <div class="panel-header">
+                        <div class="panel-title">
+                            <div class="output-icon">✓</div>
+                            <div>
+                                <h3>Output Code</h3>
+                                <p>Processed JavaScript result</p>
+                            </div>
+                        </div>
+                        <button class="secondary-btn" id="copyBtn">Copy Output</button>
+                    </div>
+
+                    <textarea
+                        id="outputCode"
+                        spellcheck="false"
+                        readonly
+                        placeholder="// Your deobfuscated code will appear here..."
+                    ></textarea>
+
+                    <div class="editor-footer">
+                        <span id="outputCount">0 characters</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+                <section class="analysis-panel">
+                    <div class="analysis-heading">
+                        <div>
+                            <h3>Code Analysis</h3>
+                            <p>Patterns detected in the input code</p>
+                        </div>
+                        <span class="analysis-tag" id="detectionCount">0 detections</span>
+                    </div>
+
+                    <div id="findings" class="findings">
+                        <div class="empty-state">
+                            No analysis available yet.
+                        </div>
+                    </div>
+                </section>
